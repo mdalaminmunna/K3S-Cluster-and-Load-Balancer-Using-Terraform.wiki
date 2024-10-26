@@ -1,4 +1,4 @@
-# Welcome to the K3S Cluster and Load Balancer Using Terraform Wiki!
+# Welcome to the K3s Cluster and Load Balancer Using Terraform Wiki!
 
 Creating a K3s cluster in a private subnet with an NGINX load balancer in a public subnet using Terraform involves multiple steps. This solution will use AWS as the cloud provider.
 
